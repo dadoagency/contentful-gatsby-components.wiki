@@ -4,6 +4,20 @@ Welcome to the contentful-gatsby-components wiki!
 
 For linking this project as a local dependency
 
+NOTE: 
+
+`yalc` does not provide a `watch` mode. The `--changed` flag is useful if you were implementing a `watch` mode, however it will not do so on its own. One would have to implement their own watch command/tool. See the bottom of this post: https://docs.joshuatz.com/cheatsheets/devops/yalc/
+
+Command from blog post in case it's ever removed:
+
+```js
+{
+  "scripts": {
+  "watch": "nodemon -e js,ts --ignore dist --exec \"tsc --sourceMap && yalc push --changed\""
+  }
+}
+```
+
 ### Intro:
 
 We need to be able to make modifications to this library while it is being used in the main Gatsby/CMS repos. You would typically do this with `yarn link`, however it has proven to be problematic. https://github.com/dadoagency/contentful-gatsby-components/issues/6
