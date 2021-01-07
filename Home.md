@@ -18,9 +18,9 @@ GitHub: https://github.com/whitecolor/yalc
 
 ### Steps:
 
-#### Step 1: Install `yarc`
+#### Step 1: Install `yalc`:
 
-Install `yarc`.
+Install `yalc`.
 
 Using NPM:
 
@@ -30,7 +30,7 @@ Using Yarn:
 
 `yarn global add yalc`
 
-#### Step 2: Publish this project locally.
+#### Step 2: Publish this project locally:
 
 Add this project as your published local dependency.
 
@@ -38,7 +38,7 @@ Run the following of the root folder of this project, not the Gatsby/CMS repo.
 
 `yalc publish` 
 
-#### Step 3:
+#### Step 3: Link the project in Gatsby/CMS repo:
 
 Link the this project locally.
 
@@ -47,11 +47,9 @@ In your Gatsby/CMS root folder, run:
 `yalc link @dadoagency/contentful-gatsby-components`
 
 
-### `yalc link`
+### Step 4: Update changes in this project
 
-`yalc link` will add a folder of dependency into the main repo.
-
-To update this, you will need to:
+You need to run a command(s) for the changes to reflect.
 
 1. Run `yalc publish` in the dependency repo after you've made changes.
 2. Run `yalc update` in the Gatsby/CMS repo.
