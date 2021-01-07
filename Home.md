@@ -61,9 +61,13 @@ In your Gatsby/CMS root folder, run:
 `yalc link @dadoagency/contentful-gatsby-components`
 
 
-### Step 4: Update changes in this project
+#### Step 4: Update changes in this project
 
 You need to run a command(s) for the changes to reflect.
+
+You can either do this manually or use a watch mode we have setup.
+
+##### Manual:
 
 1. Run `yalc publish` in the dependency repo after you've made changes.
 2. Run `yalc update` in the Gatsby/CMS repo.
@@ -71,3 +75,7 @@ You need to run a command(s) for the changes to reflect.
 Alternatively, you can simply:
 
 1. Run `yalc push` in the dependency repo after you've made changes.
+
+##### Automatic:
+
+1. Run `yarn run watch-yalc`  (This will run: `nodemon -x 'yalc push --changed'`)
